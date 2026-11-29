@@ -16,8 +16,8 @@ jobs:
       steps:
         - name: "printing path"  
           run: pwd
-        - name: "printing name"
-          run: echo Abdallah  
+        # - name: "printing name"
+        #   run: echo Abdallah  
 
 
 
