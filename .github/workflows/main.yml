@@ -11,10 +11,17 @@ jobs:
         
     
     steps:
-      - name: "printing path"  
-        run: pwd
-      - name: "printing name"
-        run: echo Abdallah  
+      - uses: actions/checkout@v3  
+      - name: "docker login"
+        run: docker login --username ${{ secrets.DOCKER_USERNAME }} --password ${{ secrets.DOCKER_PASSWORD }}
+ 
+      - name: "building image"
+        run: docker build -t  ${{ secrets.DOCKER_USERNAME }}/os . 
+        
+      - name: "push to dockerhub"
+        run: docker push  ${{ secrets.DOCKER_USERNAME }}/os  
+
+     
 
 
 
