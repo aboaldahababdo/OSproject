@@ -6,15 +6,15 @@ on:
 
 
 jobs:
-    build:
-      runs-on: ubunto-latest 
+  build:
+    runs-on: ubunto-latest 
         
     
-      steps:
+    steps:
         - name: "printing path"  
           run: pwd
-        # - name: "printing name"
-        #   run: echo Abdallah  
+        - name: "printing name"
+          run: echo Abdallah  
 
 
 
